@@ -1,0 +1,17 @@
+# Secrets and private files
+.env
+.env.*
+private/
+
+# Build output
+node_modules/
+dist/
+bin/
+obj/
+build/
+DerivedData/
+xcuserdata/
+
+# System files
+.DS_Store
+Thumbs.db
